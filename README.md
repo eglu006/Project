@@ -15,3 +15,6 @@ pip install pygame или pygame-ce
 pip install numpy
 
 pip install torch
+
+
+Чтобы поиграть в игру, необходимо скачать Tetris_main6.exe, переложить его в нужную папку после установки и запустить.
